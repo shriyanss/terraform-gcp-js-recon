@@ -11,7 +11,7 @@
 
 ```hcl
 module "js_recon" {
-  source  = "shriyanss/js-recon/gcp"
+  source  = "js-recon/js-recon/gcp"
   version = "~> 1.0"
 
   project = "my-gcp-project"
@@ -98,7 +98,7 @@ Artifacts are uploaded to `gs://<bucket>/<gcs_artifact_prefix>/` after every sca
 
 ```hcl
 module "js_recon" {
-  source  = "shriyanss/js-recon/gcp"
+  source  = "js-recon/js-recon/gcp"
   project = "my-gcp-project"
   url     = "https://example.com"
 
@@ -112,7 +112,7 @@ To disable: `break_on_map_files = false`.
 
 ```hcl
 module "js_recon" {
-  source  = "shriyanss/js-recon/gcp"
+  source  = "js-recon/js-recon/gcp"
   project = "my-gcp-project"
   url     = "https://example.com"
 
@@ -127,7 +127,7 @@ module "js_recon" {
 
 ```hcl
 module "js_recon" {
-  source  = "shriyanss/js-recon/gcp"
+  source  = "js-recon/js-recon/gcp"
   project = "my-gcp-project"
   url     = "https://example.com"
 
